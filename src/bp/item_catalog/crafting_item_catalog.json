@@ -13155,11 +13155,27 @@
                             "minecraft:mangrove_button",
                             "minecraft:cherry_button",
                             "minecraft:pale_oak_button",
+                            "minecraft:poplar_button",
                             "minecraft:bamboo_button",
                             "minecraft:stone_button",
                             "minecraft:crimson_button",
                             "minecraft:warped_button",
-                            "minecraft:polished_blackstone_button"
+                            "minecraft:polished_blackstone_button",
+                            "minecraft:wooden_button:8",
+                            "minecraft:spruce_button:8",
+                            "minecraft:birch_button:8",
+                            "minecraft:jungle_button:8",
+                            "minecraft:acacia_button:8",
+                            "minecraft:dark_oak_button:8",
+                            "minecraft:mangrove_button:8",
+                            "minecraft:cherry_button:8",
+                            "minecraft:pale_oak_button:8",
+                            "minecraft:poplar_button:8",
+                            "minecraft:bamboo_button:8",
+                            "minecraft:stone_button:8",
+                            "minecraft:crimson_button:8",
+                            "minecraft:warped_button:8",
+                            "minecraft:polished_blackstone_button:8"
                         ]
                     },
                     {
