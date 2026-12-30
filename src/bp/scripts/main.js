@@ -28,7 +28,7 @@ system.beforeEvents.startup.subscribe(({ customCommandRegistry }) => {
 
   customCommandRegistry.registerEnum("sctr:hiddenstructure", ["nether_spire"]);
 
-  customCommandRegistry.registerEnum("sctr:hiddenblock", ["summon_sculk_shrieker", "bloom_sculk_catalyst", "active_sculk_sensor_1", "active_sculk_sensor_2", "active_calibrated_sculk_sensor_1", "active_calibrated_sculk_sensor_2", "ominous_trial_spawner", "active_ominous_trial_spawner", "reward_ominous_trial_spawner", "active_trial_spawner", "reward_trial_spawner", "open_barrel", "power_lightning_rod"]);
+  customCommandRegistry.registerEnum("sctr:hiddenblock", ["summon_sculk_shrieker", "bloom_sculk_catalyst", "active_sculk_sensor_1", "active_sculk_sensor_2", "active_calibrated_sculk_sensor_1", "active_calibrated_sculk_sensor_2", "ominous_trial_spawner", "active_ominous_trial_spawner", "reward_ominous_trial_spawner", "active_trial_spawner", "reward_trial_spawner", "open_barrel", "power_lightning_rod", "save_mode_structure_block", "load_mode_structure_block", "data_mode_structure_block", "corner_mode_structure_block", "3d_export_mode_structure_block", "invalid_mode_structure_block"]);
 
   customCommandRegistry.registerEnum("sctr:actions", ["set", "clear"]);
   
@@ -906,6 +906,30 @@ system.beforeEvents.startup.subscribe(({ customCommandRegistry }) => {
             case "power_lightning_rod":
               player.dimension.runCommand(`setblock ${placeX} ${placeY} ${placeZ} lightning_rod ["powered_bit"=true]`);
               player.runCommand(`tellraw @s {"rawtext":[{"text":"§a雷を受けた避雷針を設置しました (${placeX}, ${placeY}, ${placeZ})"}]}`);
+              break;
+            case "save_mode_structure_block":
+              player.dimension.runCommand(`structure load ${block} ${placeX} ${placeY} ${placeZ}`);
+              player.runCommand(`tellraw @s {"rawtext":[{"text":"§aストラクチャーブロックを設置しました (${placeX}, ${placeY}, ${placeZ})"}]}`);
+              break;
+            case "load_mode_structure_block":
+              player.dimension.runCommand(`structure load ${block} ${placeX} ${placeY} ${placeZ}`);
+              player.runCommand(`tellraw @s {"rawtext":[{"text":"§aストラクチャーブロックを設置しました (${placeX}, ${placeY}, ${placeZ})"}]}`);
+              break;
+            case "data_mode_structure_block":
+              player.dimension.runCommand(`structure load ${block} ${placeX} ${placeY} ${placeZ}`);
+              player.runCommand(`tellraw @s {"rawtext":[{"text":"§aストラクチャーブロックを設置しました (${placeX}, ${placeY}, ${placeZ})"}]}`);
+              break;
+            case "corner_mode_structure_block":
+              player.dimension.runCommand(`structure load ${block} ${placeX} ${placeY} ${placeZ}`);
+              player.runCommand(`tellraw @s {"rawtext":[{"text":"§aストラクチャーブロックを設置しました (${placeX}, ${placeY}, ${placeZ})"}]}`);
+              break;
+            case "3d_export_mode_structure_block":
+              player.dimension.runCommand(`structure load ${block} ${placeX} ${placeY} ${placeZ}`);
+              player.runCommand(`tellraw @s {"rawtext":[{"text":"§aストラクチャーブロックを設置しました (${placeX}, ${placeY}, ${placeZ})"}]}`);
+              break;
+            case "invalid_mode_structure_block":
+              player.dimension.runCommand(`structure load ${block} ${placeX} ${placeY} ${placeZ}`);
+              player.runCommand(`tellraw @s {"rawtext":[{"text":"§aストラクチャーブロックを設置しました (${placeX}, ${placeY}, ${placeZ})"}]}`);
               break;
             default:
               player.runCommand(`tellraw @s {"rawtext":[{"text":"§c無効なブロックID: ${block}"}]}`);
